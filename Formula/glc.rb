@@ -1,9 +1,9 @@
 class Glc < Formula
   desc "Git history file viewer - TUI for exploring files from git history"
   homepage "https://github.com/soomtong/gluck"
-  url "https://github.com/soomtong/gluck/releases/download/v0.20.0/glc-0.20.0-darwin-aarch64.tar.gz"
-  version "0.20.0"
-  sha256 "7fdd0b935059176ccfd4a6c57b50bf2f2eced68d3767feb095cf3003e7de868b"
+  url "https://github.com/soomtong/gluck/releases/download/v0.21.0/glc-0.21.0-darwin-aarch64.tar.gz"
+  version "0.21.0"
+  sha256 "b34dc7c9be2d6a06ff600a4c78852e99cf9e533137a4d0134f7514156b09c6fa"
   license "MIT"
 
   def install
