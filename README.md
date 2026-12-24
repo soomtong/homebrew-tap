@@ -9,6 +9,7 @@ brew trust soomtong/tap
 |---|---|---|
 | `tsl` | Formula | 공개 |
 | `glc` | Formula | 공개 |
+| `cyber` | Formula | 공개 |
 | `voxio` | Cask | 비공개 (개인용) |
 | `scrollgrab` | Cask | 비공개 (개인용) |
 
