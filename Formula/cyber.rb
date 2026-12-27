@@ -5,19 +5,19 @@ class Cyber < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/soomtong/cyber/releases/download/0.5.16/cyber-macos-arm64.tar.gz"
-      sha256 "5311520f6e9f841e2d38b169410eff42eebc78ddcc5f9acc227282b390b68dfb"
+      url "https://github.com/soomtong/cyber/releases/download/0.5.17/cyber-macos-arm64.tar.gz"
+      sha256 "d285c8d08ba060b8b793f600f288615f892ea64481f5155063b8ac1325f6abb5"
     end
     on_intel do
-      url "https://github.com/soomtong/cyber/releases/download/0.5.16/cyber-macos-x64.tar.gz"
-      sha256 "77b763c4b8285c9ae0b33821a2197d46a9c8c39f984f8cbbabcde46de748400c"
+      url "https://github.com/soomtong/cyber/releases/download/0.5.17/cyber-macos-x64.tar.gz"
+      sha256 "f978e8c6012e83d760b3da300de2f09a631dcc725ceee5dc3327ff4e264865c2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/soomtong/cyber/releases/download/0.5.16/cyber-linux-x64.tar.gz"
-      sha256 "0c7ff6724373cf2556fe903cd769c1d333eacc9928139f8c8ad326659d304246"
+      url "https://github.com/soomtong/cyber/releases/download/0.5.17/cyber-linux-x64.tar.gz"
+      sha256 "a3e4b1901b5922de7b88ceb5f083d4ba8bf5f710fd4b475a20785ebec2dd461b"
     end
   end
 
